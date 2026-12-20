@@ -1,0 +1,21 @@
+{
+  "approach": "Selected Features",
+  "members": [
+    "lr",
+    "mlp",
+    "gb",
+    "rf"
+  ],
+  "member_cv_f1": {
+    "lr": 0.750594,
+    "mlp": 0.750146,
+    "gb": 0.749827,
+    "rf": 0.747921
+  },
+  "rank_weights": [
+    4,
+    3,
+    2,
+    1
+  ]
+}

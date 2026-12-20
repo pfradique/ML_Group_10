@@ -1,0 +1,2 @@
+Fold_Verified,Clone_Check,Backward_Groups_Match,Feature_Order_Match,Numerical_Max_Diff,Pipeline_Pred_Match,Train_Shape,Val_Shape,Status
+1,True,True,True,0.0,True,"(717, 15)","(861, 15)",Passed

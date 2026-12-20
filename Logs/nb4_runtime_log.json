@@ -1,0 +1,37 @@
+{
+    "notebook": "4_exploratory_data_analysis(EDA).ipynb",
+    "run_mode": "FULL",
+    "total_seconds": 8.2931,
+    "total_minutes": 0.1382,
+    "sections_seconds": {
+        "4.1 Target Variable Analysis": 0.2292,
+        "4.2 Categorical Variables": 1.382,
+        "4.3.1 Numerical Summary by Target": 0.1682,
+        "4.3.2 Numerical Boxplots": 1.5948,
+        "4.3.3 RFM Repeat Rate Analysis": 0.8445,
+        "4.4 Categorical vs Target": 0.1178,
+        "4.5 Correlation Analysis": 2.9126,
+        "4.6 Temporal Analysis": 0.6765,
+        "4.7 Customer Dataset Analysis": 0.1174
+    },
+    "sections_minutes": {
+        "4.1 Target Variable Analysis": 0.0038,
+        "4.2 Categorical Variables": 0.023,
+        "4.3.1 Numerical Summary by Target": 0.0028,
+        "4.3.2 Numerical Boxplots": 0.0266,
+        "4.3.3 RFM Repeat Rate Analysis": 0.0141,
+        "4.4 Categorical vs Target": 0.002,
+        "4.5 Correlation Analysis": 0.0485,
+        "4.6 Temporal Analysis": 0.0113,
+        "4.7 Customer Dataset Analysis": 0.002
+    },
+    "generated_outputs": [
+        "..\\Results\\nb4_target_summary.csv",
+        "..\\Results\\nb4_categorical_association.csv",
+        "..\\Results\\nb4_rfm_summary.csv",
+        "..\\Results\\nb4_highly_correlated_pairs.csv",
+        "..\\Results\\nb4_annual_repeat_rate.csv",
+        "..\\Results\\nb4_customer_matching_association.csv",
+        "..\\Logs\\nb4_runtime_log.json"
+    ]
+}

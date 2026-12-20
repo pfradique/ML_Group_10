@@ -1,0 +1,30 @@
+{
+    "notebook": "3_data_quality.ipynb",
+    "run_mode": "FULL",
+    "total_seconds": 3.6398,
+    "total_minutes": 0.0607,
+    "sections_seconds": {
+        "3.1 Missing Values": 0.0369,
+        "3.2 Duplicates & Empty Rows": 0.1124,
+        "3.3 Consistency Rules (5 Groups)": 0.1938,
+        "3.4.1 Distribution & IQR Analysis": 0.1501,
+        "3.4.1 Visual Diagnostics": 2.6719,
+        "3.4.2 Anomaly Investigation & Overlap": 0.2938
+    },
+    "sections_minutes": {
+        "3.1 Missing Values": 0.0006,
+        "3.2 Duplicates & Empty Rows": 0.0019,
+        "3.3 Consistency Rules (5 Groups)": 0.0032,
+        "3.4.1 Distribution & IQR Analysis": 0.0025,
+        "3.4.1 Visual Diagnostics": 0.0445,
+        "3.4.2 Anomaly Investigation & Overlap": 0.0049
+    },
+    "generated_outputs": [
+        "..\\Results\\nb3_missing_summary.csv",
+        "..\\Results\\nb3_consistency_summary.csv",
+        "..\\Results\\nb3_distribution_summary.csv",
+        "..\\Results\\nb3_outlier_summary.csv",
+        "..\\Results\\nb3_overlap_summary.csv",
+        "..\\Logs\\nb3_runtime_log.json"
+    ]
+}

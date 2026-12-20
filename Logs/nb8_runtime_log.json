@@ -1,0 +1,39 @@
+{
+    "notebook": "8_feature_selection.ipynb",
+    "run_mode": "FULL_PRODUCTION",
+    "use_cache": false,
+    "total_seconds": 1700.3108,
+    "total_minutes": 28.3385,
+    "sections_seconds": {
+        "8.1 Partitions & Baseline": 7.0541,
+        "8.2 Filter Methods": 45.4463,
+        "8.3 Wrapper Methods": 1412.3108,
+        "8.4 Embedded Methods": 118.8135,
+        "8.5 Combining Strategies": 19.0577,
+        "8.6 Overall Comparison & Pareto": 0.4165,
+        "8.7 Module Equivalence & Export": 96.8125
+    },
+    "sections_minutes": {
+        "8.1 Partitions & Baseline": 0.1176,
+        "8.2 Filter Methods": 0.7574,
+        "8.3 Wrapper Methods": 23.5385,
+        "8.4 Embedded Methods": 1.9802,
+        "8.5 Combining Strategies": 0.3176,
+        "8.6 Overall Comparison & Pareto": 0.0069,
+        "8.7 Module Equivalence & Export": 1.6135
+    },
+    "generated_outputs": [
+        "..\\Logs\\feature_selection_recipe.json",
+        "..\\Results\\feature_selection_overall_summary.csv",
+        "..\\Results\\feature_selection_pareto.csv",
+        "..\\Results\\feature_selection_paired_vs_baseline.csv",
+        "..\\Results\\feature_selection_filter_comparison.csv",
+        "..\\Results\\feature_selection_wrapper_comparison.csv",
+        "..\\Results\\feature_selection_embedded_comparison.csv",
+        "..\\Results\\feature_selection_sequential_grid.csv",
+        "..\\Results\\feature_selection_stability.csv",
+        "..\\Results\\feature_selection_noise_audit.csv",
+        "..\\Results\\feature_selection_equivalence.csv",
+        "..\\Logs\\nb8_runtime_log.json"
+    ]
+}

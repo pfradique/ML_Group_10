@@ -1,0 +1,54 @@
+{
+  "dataset": "customers",
+  "steps": [
+    {
+      "column": "customer_type",
+      "action": "Drop column",
+      "reason": "Column contains only missing values",
+      "rows_affected": 1143,
+      "carries": {
+        "operation": "drop_column"
+      }
+    },
+    {
+      "column": "commercial_region",
+      "action": "Recover missing values",
+      "reason": "Consistent geographical mapping from postal_area",
+      "rows_affected": 69,
+      "carries": {
+        "source": "postal_area",
+        "destination": "commercial_region"
+      }
+    },
+    {
+      "column": "commercial_region",
+      "action": "Recover missing values",
+      "reason": "Consistent geographical mapping from postal_code",
+      "rows_affected": 2,
+      "carries": {
+        "source": "postal_code",
+        "destination": "commercial_region"
+      }
+    },
+    {
+      "column": "municipality",
+      "action": "Recover missing values",
+      "reason": "Consistent geographical mapping from postal_area",
+      "rows_affected": 61,
+      "carries": {
+        "source": "postal_area",
+        "destination": "municipality"
+      }
+    },
+    {
+      "column": "municipality",
+      "action": "Recover missing values",
+      "reason": "Consistent geographical mapping from postal_code",
+      "rows_affected": 0,
+      "carries": {
+        "source": "postal_code",
+        "destination": "municipality"
+      }
+    }
+  ]
+}

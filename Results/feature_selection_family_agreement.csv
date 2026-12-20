@@ -1,0 +1,4 @@
+Method A,Method B,Mean_Common,Mean_Jaccard
+Mutual Information,Random Forest,19.4,0.3835294117647059
+Backward Selection,Random Forest,12.4,0.22022177090235165
+Mutual Information,Backward Selection,4.8,0.14248111924195514

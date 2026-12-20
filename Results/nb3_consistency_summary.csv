@@ -1,0 +1,48 @@
+Rule,Type,Violations,Percentage (%),Rows Evaluated,Rows Not Evaluated,Coverage (%)
+Prior mean = total spend / purchase count,Potential Inconsistency,78,1.38,5672,194,96.69
+Prior minimum <= mean <= maximum,Consistency Rule,77,1.36,5672,862,86.81
+Prior maximum <= total spend,Potential Inconsistency,45,0.77,5866,668,89.78
+Potential negative gross margin,Business Warning,39,0.6,6469,65,99.01
+prior_mean_gap_days >= 0,Consistency Rule,16,0.31,5226,1308,79.98
+prior_mean_purchase_value >= 0,Business Warning,16,0.28,5672,862,86.81
+days_since_previous_purchase must be non-negative,Consistency Rule,16,0.28,5673,861,86.82
+spend_365d >= 0,Business Warning,15,0.24,6274,260,96.02
+spend_180d <= spend_365d,Business Warning,15,0.24,6274,260,96.02
+prior_purchase_count >= 0,Consistency Rule,0,0.0,6469,65,99.01
+prior_std_purchase_value >= 0,Consistency Rule,0,0.0,5421,1113,82.97
+prior_std_gap_days >= 0,Consistency Rule,0,0.0,5056,1478,77.38
+prior_total_spend >= 0,Business Warning,0,0.0,6469,65,99.01
+prior_min_purchase_value >= 0,Business Warning,0,0.0,5866,668,89.78
+prior_max_purchase_value >= 0,Business Warning,0,0.0,5866,668,89.78
+Prior maximum >= minimum,Consistency Rule,0,0.0,5866,668,89.78
+purchase_count_30d >= 0,Consistency Rule,0,0.0,6469,65,99.01
+purchase_count_90d >= 0,Consistency Rule,0,0.0,6469,65,99.01
+purchase_count_180d >= 0,Consistency Rule,0,0.0,6469,65,99.01
+purchase_count_365d >= 0,Consistency Rule,0,0.0,6469,65,99.01
+purchase_count_30d <= purchase_count_90d,Consistency Rule,0,0.0,6469,65,99.01
+purchase_count_90d <= purchase_count_180d,Consistency Rule,0,0.0,6469,65,99.01
+purchase_count_180d <= purchase_count_365d,Consistency Rule,0,0.0,6469,65,99.01
+spend_30d >= 0,Business Warning,0,0.0,6469,65,99.01
+spend_90d >= 0,Business Warning,0,0.0,6469,65,99.01
+spend_180d >= 0,Business Warning,0,0.0,6469,65,99.01
+spend_30d <= spend_90d,Business Warning,0,0.0,6469,65,99.01
+spend_90d <= spend_180d,Business Warning,0,0.0,6469,65,99.01
+purchase_count_30d must be integer,Consistency Rule,0,0.0,6469,65,99.01
+purchase_count_90d must be integer,Consistency Rule,0,0.0,6469,65,99.01
+purchase_count_180d must be integer,Consistency Rule,0,0.0,6469,65,99.01
+purchase_count_365d must be integer,Consistency Rule,0,0.0,6469,65,99.01
+365-day purchases <= total prior purchases,Potential Inconsistency,0,0.0,6469,65,99.01
+Total Liquido = Total Bruto - Discounts,Consistency Rule,0,0.0,6469,65,99.01
+Total a Pagar = Total Liquido + Taxes,Consistency Rule,0,0.0,6469,65,99.01
+N_ Detalhes must be non-negative,Consistency Rule,0,0.0,6469,65,99.01
+invoice_count_current_purchase must be non-negative,Consistency Rule,0,0.0,6469,65,99.01
+customer_tenure_days must be non-negative,Consistency Rule,0,0.0,6469,65,99.01
+prior_purchase_count must be integer,Consistency Rule,0,0.0,6469,65,99.01
+N_ Detalhes must be integer,Consistency Rule,0,0.0,6469,65,99.01
+invoice_count_current_purchase must be integer,Consistency Rule,0,0.0,6469,65,99.01
+N_ Detalhes should be greater than zero,Potential Inconsistency,0,0.0,6469,65,99.01
+invoice_count_current_purchase should be greater than zero,Potential Inconsistency,0,0.0,6469,65,99.01
+Customer tenure >= days since previous purchase,Potential Inconsistency,0,0.0,5673,861,86.82
+Purchase year >= customer registration year,Potential Inconsistency,0,0.0,6469,65,99.01
+Target must be 0 or 1,Consistency Rule,0,0.0,6534,0,100.0
+Purchase date must be valid,Consistency Rule,0,0.0,6469,65,99.01

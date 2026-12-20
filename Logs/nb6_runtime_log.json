@@ -1,0 +1,30 @@
+{
+    "notebook": "6_feature_engineering.ipynb",
+    "run_mode": "FULL",
+    "total_seconds": 17.4851,
+    "total_minutes": 0.2914,
+    "sections_seconds": {
+        "6.1 Customer Data Integration": 0.0204,
+        "6.2 Transaction & Financial Features": 0.0434,
+        "6.3 Temporal Features": 0.0257,
+        "6.4 Customer Behaviour Features": 0.041,
+        "6.5 Historical Preferences": 16.7001,
+        "6.6 Window & Trend Features": 0.0451,
+        "6.7\u20136.8 Validation & Export": 0.4082
+    },
+    "sections_minutes": {
+        "6.1 Customer Data Integration": 0.0003,
+        "6.2 Transaction & Financial Features": 0.0007,
+        "6.3 Temporal Features": 0.0004,
+        "6.4 Customer Behaviour Features": 0.0007,
+        "6.5 Historical Preferences": 0.2783,
+        "6.6 Window & Trend Features": 0.0008,
+        "6.7\u20136.8 Validation & Export": 0.0068
+    },
+    "generated_outputs": [
+        "..\\Data\\interim\\train_engineered.csv",
+        "..\\Data\\interim\\feature_summary.csv",
+        "..\\Results\\nb6_engineered_stats.csv",
+        "..\\Logs\\nb6_runtime_log.json"
+    ]
+}

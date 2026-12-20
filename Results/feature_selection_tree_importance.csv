@@ -1,0 +1,165 @@
+Strategy,Feature,Importance
+Decision Tree,Custo,0.029425654442856653
+Decision Tree,N_ Detalhes,0.029465274453703682
+Decision Tree,Total Bruto,0.01425803887775472
+Decision Tree,Total Desc_ Global,0.002439124929081469
+Decision Tree,Total Desc_ Linha,0.027368764648093846
+Decision Tree,Total Imp_,0.02143020963468238
+Decision Tree,Total Liquido,0.00924049855380827
+Decision Tree,Total Portes,0.0033406810561456947
+Decision Tree,Total a Pagar,0.0070249910326201535
+Decision Tree,average_invoice_value,0.009262677039785738
+Decision Tree,city,0.025819614231103162
+Decision Tree,commercial_region,0.010158728090990478
+Decision Tree,commercial_zone,0.0
+Decision Tree,country_or_region,0.0002948947754517828
+Decision Tree,customer_since_year,0.007110509678497327
+Decision Tree,customer_tenure_days,0.01971914806839379
+Decision Tree,days_since_previous_purchase,0.015477672180133299
+Decision Tree,discount_rate,0.027073492239827156
+Decision Tree,document_series,0.002229938031483785
+Decision Tree,gross_profit,0.02270683811885133
+Decision Tree,invoice_count_current_purchase,0.0015997513953894475
+Decision Tree,is_first_purchase,0.0
+Decision Tree,island,0.012019466896445454
+Decision Tree,missingindicator_days_since_previous_purchase,0.0
+Decision Tree,missingindicator_prior_max_purchase_value,0.0005589248686487581
+Decision Tree,missingindicator_prior_mean_gap_days,0.0003373389074451881
+Decision Tree,missingindicator_prior_mean_purchase_value,0.0001713499915955184
+Decision Tree,missingindicator_prior_min_purchase_value,0.0
+Decision Tree,missingindicator_prior_purchase_with_discount,0.0022752026827523534
+Decision Tree,missingindicator_prior_std_gap_days,0.0006635975446675642
+Decision Tree,missingindicator_prior_std_purchase_value,0.00013493556297807522
+Decision Tree,missingindicator_purchase_frequency,0.00013493556297807522
+Decision Tree,missingindicator_purchase_value_cv,0.00012621456397064794
+Decision Tree,missingindicator_relative_purchase_value,0.0005837209352760051
+Decision Tree,missingindicator_relative_recency,0.0006053535433390054
+Decision Tree,missingindicator_spend_181_365d,0.0
+Decision Tree,missingindicator_spend_365d,0.0
+Decision Tree,municipality,0.013276133761958584
+Decision Tree,payment_type,0.002356818664571393
+Decision Tree,payment_type_pref,0.002010041737255313
+Decision Tree,postal_area,0.0228251431800253
+Decision Tree,prior_max_purchase_value,0.0034914274104436414
+Decision Tree,prior_mean_gap_days,0.018760651799320543
+Decision Tree,prior_mean_purchase_value,0.016018390206789003
+Decision Tree,prior_min_purchase_value,0.012361362161505626
+Decision Tree,prior_purchase_count,0.006238227819280498
+Decision Tree,prior_purchase_with_discount,0.0056584776765673025
+Decision Tree,prior_std_gap_days,0.018820203566915487
+Decision Tree,prior_std_purchase_value,0.01811730751385489
+Decision Tree,prior_total_spend,0.015239386389551255
+Decision Tree,profit_flag,0.0
+Decision Tree,profit_margin,0.043280393971735234
+Decision Tree,purchase_count_180d,0.0017764441695054798
+Decision Tree,purchase_count_181_365d,0.007571008318643542
+Decision Tree,purchase_count_30d,0.00013493556297807522
+Decision Tree,purchase_count_31_90d,0.004149811059167652
+Decision Tree,purchase_count_365d,0.07443320616874109
+Decision Tree,purchase_count_90d,0.0018167337835233856
+Decision Tree,purchase_count_91_180d,0.002610690935154927
+Decision Tree,purchase_day_of_week,0.015187778191586667
+Decision Tree,purchase_frequency,0.02532567597464224
+Decision Tree,purchase_frequency_trend,0.005195328460218555
+Decision Tree,purchase_month,0.02618253927634807
+Decision Tree,purchase_value_cv,0.020760736789322245
+Decision Tree,random_noise,0.04386944330858235
+Decision Tree,relative_purchase_value,0.01703257556855045
+Decision Tree,relative_recency,0.01707523344940006
+Decision Tree,salesperson,0.0045301781432978095
+Decision Tree,salesperson_pref,0.002299904571514498
+Decision Tree,shipping_ratio,0.009812355176192935
+Decision Tree,spend_180d,0.01668332204995634
+Decision Tree,spend_181_365d,0.006693301358822745
+Decision Tree,spend_30d,0.00727703569584374
+Decision Tree,spend_31_90d,0.06546827496693189
+Decision Tree,spend_365d,0.02792933096389494
+Decision Tree,spend_90d,0.030681338056987528
+Decision Tree,spend_91_180d,0.01263199591041024
+Decision Tree,spending_trend,0.012969075644789756
+Decision Tree,transport_method,0.02485649101611789
+Decision Tree,transport_method_pref,0.00969426730838826
+Decision Tree,warehouse,0.0038394797219617723
+Decision Tree,warehouse_pref,0.0
+Random Forest,Custo,0.022750580581938358
+Random Forest,N_ Detalhes,0.020886592549670555
+Random Forest,Total Bruto,0.023410903191974846
+Random Forest,Total Desc_ Global,0.0010163071090517279
+Random Forest,Total Desc_ Linha,0.024273044569590778
+Random Forest,Total Imp_,0.021726699977342112
+Random Forest,Total Liquido,0.02154457417411113
+Random Forest,Total Portes,0.0073101481454243954
+Random Forest,Total a Pagar,0.021504451681905297
+Random Forest,average_invoice_value,0.023256031391944883
+Random Forest,city,0.01876671572592305
+Random Forest,commercial_region,0.008439327244045228
+Random Forest,commercial_zone,0.0002089979990670789
+Random Forest,country_or_region,0.00023116492554868892
+Random Forest,customer_since_year,0.007033720241462299
+Random Forest,customer_tenure_days,0.017578136236543435
+Random Forest,days_since_previous_purchase,0.023342621537489505
+Random Forest,discount_rate,0.021850065164312652
+Random Forest,document_series,0.002794595758117114
+Random Forest,gross_profit,0.024665339443439308
+Random Forest,invoice_count_current_purchase,0.0018406963121764513
+Random Forest,is_first_purchase,0.0004905480744146283
+Random Forest,island,0.011264793181978351
+Random Forest,missingindicator_days_since_previous_purchase,0.00044346774763489487
+Random Forest,missingindicator_prior_max_purchase_value,0.0004141756740893964
+Random Forest,missingindicator_prior_mean_gap_days,0.000888491930705628
+Random Forest,missingindicator_prior_mean_purchase_value,0.0005833312491739169
+Random Forest,missingindicator_prior_min_purchase_value,0.00047866579204168986
+Random Forest,missingindicator_prior_purchase_with_discount,0.0010059018261550545
+Random Forest,missingindicator_prior_std_gap_days,0.0013152887370593738
+Random Forest,missingindicator_prior_std_purchase_value,0.0008802099842294391
+Random Forest,missingindicator_purchase_frequency,0.00044946440560568164
+Random Forest,missingindicator_purchase_value_cv,0.0008467053172868041
+Random Forest,missingindicator_relative_purchase_value,0.0004514107437395367
+Random Forest,missingindicator_relative_recency,0.0007747228736946104
+Random Forest,missingindicator_spend_181_365d,2.1012385852057748e-06
+Random Forest,missingindicator_spend_365d,0.0
+Random Forest,municipality,0.02197596797605395
+Random Forest,payment_type,0.0034012387265850096
+Random Forest,payment_type_pref,0.0016927454119575493
+Random Forest,postal_area,0.022637236584385136
+Random Forest,prior_max_purchase_value,0.014548169517046442
+Random Forest,prior_mean_gap_days,0.02441599739907365
+Random Forest,prior_mean_purchase_value,0.017518524496162913
+Random Forest,prior_min_purchase_value,0.015363896927534143
+Random Forest,prior_purchase_count,0.014344613243757198
+Random Forest,prior_purchase_with_discount,0.005426536704697216
+Random Forest,prior_std_gap_days,0.015336144535534085
+Random Forest,prior_std_purchase_value,0.01689140119894873
+Random Forest,prior_total_spend,0.02209877126544205
+Random Forest,profit_flag,0.0004127968629337759
+Random Forest,profit_margin,0.03201624320828382
+Random Forest,purchase_count_180d,0.014433954278133312
+Random Forest,purchase_count_181_365d,0.012082395584289005
+Random Forest,purchase_count_30d,0.0035006431775205676
+Random Forest,purchase_count_31_90d,0.014695800365947902
+Random Forest,purchase_count_365d,0.025232052145021854
+Random Forest,purchase_count_90d,0.01392099620423139
+Random Forest,purchase_count_91_180d,0.005607786201502704
+Random Forest,purchase_day_of_week,0.01017013758038193
+Random Forest,purchase_frequency,0.02969618283906289
+Random Forest,purchase_frequency_trend,0.005936228983539407
+Random Forest,purchase_month,0.019291848376436705
+Random Forest,purchase_value_cv,0.015421326543864999
+Random Forest,random_noise,0.026986408161836107
+Random Forest,relative_purchase_value,0.015805307130080406
+Random Forest,relative_recency,0.016026336514290092
+Random Forest,salesperson,0.0065483240684044266
+Random Forest,salesperson_pref,0.0034637602868951346
+Random Forest,shipping_ratio,0.0081073141966365
+Random Forest,spend_180d,0.02924099731527946
+Random Forest,spend_181_365d,0.014512916148452177
+Random Forest,spend_30d,0.007610658977817528
+Random Forest,spend_31_90d,0.02267389331514838
+Random Forest,spend_365d,0.033710519284978126
+Random Forest,spend_90d,0.02217766829894926
+Random Forest,spend_91_180d,0.015144288697958535
+Random Forest,spending_trend,0.015790527885879094
+Random Forest,transport_method,0.01586649620484254
+Random Forest,transport_method_pref,0.011471653159837449
+Random Forest,warehouse,0.0018405471448568755
+Random Forest,warehouse_pref,0.00023317437977353342

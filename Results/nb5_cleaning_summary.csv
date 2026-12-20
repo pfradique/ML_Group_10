@@ -1,0 +1,4 @@
+Metric,Train Before,Train After,Customers Before,Customers After
+Observations,6534,6469,1143,1143
+Features,39,39,13,12
+Missing Values,9818,6746,3385,2110

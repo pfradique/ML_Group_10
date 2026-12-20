@@ -1,0 +1,9 @@
+Component,Selected Strategy
+Excluded Identifiers (Scenario C),"customer_id, company_name, address, street, postal_code"
+Numerical Imputation,Median
+Categorical Imputation,Mode
+Missing Indicators,Enabled
+Categorical Encoding,Ordinal
+Numerical Transformation,Yeo-Johnson
+Feature Scaling,MinMax
+Validation Strategy,Temporal CV (5 folds) with 90-day gap

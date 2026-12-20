@@ -1,0 +1,4 @@
+Dataset,Rows,Columns,Numeric_Cols,Categorical_Object_Cols,Total_Missing_Cells,Cols_With_Missing,Exact_Duplicate_Rows,Memory_MB
+train.csv (raw),6534,39,32,7,9818,36,0,4.57
+test.csv (raw),986,38,31,7,489,12,0,0.68
+clientes.csv (raw),1143,13,3,10,3385,9,0,0.84

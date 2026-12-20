@@ -1,0 +1,24 @@
+{
+  "notebook": "10_hyperparameter_optimization.ipynb",
+  "run_mode": "FULL_PRODUCTION",
+  "scenario": "C (15 selected features, 4 customer quasi-identifiers excluded)",
+  "total_runtime_sec": 2795.93,
+  "total_runtime_min": 46.6,
+  "section_timings_sec": {
+    "lr": 66.89,
+    "nb": 13.94,
+    "nb_calibration": 0.73,
+    "knn": 88.69,
+    "dt": 31.6,
+    "bagging": 101.93,
+    "rf": 316.86,
+    "ada": 632.34,
+    "gb": 224.28,
+    "hgb": 458.93,
+    "svm": 346.97,
+    "mlp": 471.04,
+    "voting": 35.66
+  },
+  "top_model": "Gradient Boosting | All Features",
+  "top_val_f1": 0.7513
+}

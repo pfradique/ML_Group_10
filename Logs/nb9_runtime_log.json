@@ -1,0 +1,28 @@
+{
+    "notebook": "9_classification_benchmarking.ipynb",
+    "run_mode": "FULL_PRODUCTION",
+    "use_cache": false,
+    "total_seconds": 1299.7305,
+    "total_minutes": 21.6622,
+    "sections_seconds": {
+        "9.1 Temporal Fold Preparation": 1124.0339,
+        "9.2 Multi-Family Benchmarking": 174.1188,
+        "9.3 Generalization & FS Impact": 0.8841,
+        "9.4 Scoreboard & Prioritization": 0.3645
+    },
+    "sections_minutes": {
+        "9.1 Temporal Fold Preparation": 18.7339,
+        "9.2 Multi-Family Benchmarking": 2.902,
+        "9.3 Generalization & FS Impact": 0.0147,
+        "9.4 Scoreboard & Prioritization": 0.0061
+    },
+    "generated_outputs": [
+        "..\\Data\\cache\\benchmark_folds.joblib",
+        "..\\Results\\classification_benchmark_results.csv",
+        "..\\Results\\classification_benchmark_summary.csv",
+        "..\\Results\\classification_scoreboard.csv",
+        "..\\Results\\classification_best_configurations.csv",
+        "..\\Results\\classification_optimization_candidates.csv",
+        "..\\Logs\\nb9_runtime_log.json"
+    ]
+}

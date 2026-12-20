@@ -1,0 +1,45 @@
+{
+    "notebook": "7_data_preprocessing.ipynb",
+    "run_mode": "FULL",
+    "total_seconds": 188.8716,
+    "total_minutes": 3.1479,
+    "sections_seconds": {
+        "7.1 Validation Strategy": 0.0796,
+        "7.2 Feature Classification": 0.0393,
+        "7.3 Missing Value Treatment": 10.3442,
+        "7.4 Categorical Encoding": 4.3514,
+        "7.5 Feature Transformation": 9.0147,
+        "7.6 Feature Scaling": 32.935,
+        "7.7 Consolidated Pipeline": 1.0541,
+        "7.8 Evaluation, Interactions & Friedman": 104.1049,
+        "7.9 Export & Equivalence": 26.4028,
+        "7.10 Reusable Validation Check": 0.0446
+    },
+    "sections_minutes": {
+        "7.1 Validation Strategy": 0.0013,
+        "7.2 Feature Classification": 0.0007,
+        "7.3 Missing Value Treatment": 0.1724,
+        "7.4 Categorical Encoding": 0.0725,
+        "7.5 Feature Transformation": 0.1502,
+        "7.6 Feature Scaling": 0.5489,
+        "7.7 Consolidated Pipeline": 0.0176,
+        "7.8 Evaluation, Interactions & Friedman": 1.7351,
+        "7.9 Export & Equivalence": 0.44,
+        "7.10 Reusable Validation Check": 0.0007
+    },
+    "generated_outputs": [
+        "..\\Logs\\preprocessing_recipe.json",
+        "..\\Results\\preprocessing_summary.csv",
+        "..\\Results\\pipeline_metrics.csv",
+        "..\\Results\\imputation_results.csv",
+        "..\\Results\\encoding_results.csv",
+        "..\\Results\\transformation_results.csv",
+        "..\\Results\\scaling_results.csv",
+        "..\\Results\\interaction_results.csv",
+        "..\\Results\\friedman_results.csv",
+        "..\\Results\\implementation_equivalence.csv",
+        "..\\Results\\predictive_equivalence.csv",
+        "..\\Results\\temporal_validation_summary.csv",
+        "..\\Logs\\nb7_runtime_log.json"
+    ]
+}

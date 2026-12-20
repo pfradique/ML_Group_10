@@ -1,0 +1,11 @@
+Rule,Remaining Violations
+Negative prior purchase count,0
+Negative historical purchase std,0
+Negative historical mean gap,0
+Negative historical gap std,0
+Negative recency,0
+Negative historical spending,0
+Inconsistent historical mean,0
+Historical maximum exceeds total,10
+365-day spending exceeds historical total,3
+180-day spending exceeds 365-day spending,0

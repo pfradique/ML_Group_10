@@ -1,0 +1,44 @@
+Feature,Folds_Selected,Selection_Rate_Pct
+Total Imp_,5,100.0
+purchase_frequency,5,100.0
+spend_365d,5,100.0
+N_ Detalhes,4,80.0
+city,3,60.0
+discount_rate,3,60.0
+profit_margin,3,60.0
+purchase_count_181_365d,3,60.0
+purchase_count_31_90d,3,60.0
+Custo,2,40.0
+Total Desc_ Linha,2,40.0
+gross_profit,2,40.0
+missingindicator_purchase_frequency,2,40.0
+prior_mean_gap_days,2,40.0
+prior_purchase_with_discount,2,40.0
+salesperson_pref,2,40.0
+Total Portes,1,20.0
+commercial_region,1,20.0
+missingindicator_prior_mean_gap_days,1,20.0
+missingindicator_prior_purchase_with_discount,1,20.0
+missingindicator_prior_std_purchase_value,1,20.0
+missingindicator_relative_recency,1,20.0
+payment_type,1,20.0
+payment_type_pref,1,20.0
+postal_area,1,20.0
+prior_purchase_count,1,20.0
+prior_std_purchase_value,1,20.0
+prior_total_spend,1,20.0
+purchase_count_365d,1,20.0
+purchase_count_91_180d,1,20.0
+purchase_day_of_week,1,20.0
+purchase_frequency_trend,1,20.0
+purchase_month,1,20.0
+random_noise,1,20.0
+relative_recency,1,20.0
+salesperson,1,20.0
+shipping_ratio,1,20.0
+spend_181_365d,1,20.0
+spend_30d,1,20.0
+spend_31_90d,1,20.0
+spend_91_180d,1,20.0
+transport_method,1,20.0
+transport_method_pref,1,20.0

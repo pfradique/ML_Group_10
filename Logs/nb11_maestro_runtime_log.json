@@ -1,0 +1,10 @@
+{
+  "notebook": "Main_Project_Report.ipynb",
+  "scenario": "C (15 selected features, 4 customer quasi-identifiers excluded)",
+  "total_runtime_sec": 60.55,
+  "total_runtime_min": 1.01,
+  "selected_champion": "Random Forest | All Features",
+  "holdout_f1": 0.7806,
+  "submission_file": "Data/output/ML_Group_10_Version07.csv",
+  "kaggle_description": "Version07 | Random Forest | All-82 (Scenario C) (4 Customer IDs excluded, 26 EngFeatures, MinMax) | TemporalCV_F1=0.7510 | Holdout_F1=0.7806, HO_AUC=0.8018 | TestPosRate=72.6%"
+}

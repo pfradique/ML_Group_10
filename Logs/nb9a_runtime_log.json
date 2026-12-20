@@ -1,0 +1,19 @@
+{
+    "notebook": "9a_qualidade_das_features.ipynb",
+    "run_mode": "FULL_PRODUCTION",
+    "run_heavy_sbs": false,
+    "total_seconds": 87.7797,
+    "total_minutes": 1.463,
+    "sections_seconds": {
+        "9a.1 Lineage & Quality Audit": 0.4942,
+        "9a.2 Integrity Audits": 0.0827,
+        "9a.3 Quasi-IDs, Overlap & Redundancy": 0.9051,
+        "9a.4 Controlled Ablations": 85.9591
+    },
+    "sections_minutes": {
+        "9a.1 Lineage & Quality Audit": 0.0082,
+        "9a.2 Integrity Audits": 0.0014,
+        "9a.3 Quasi-IDs, Overlap & Redundancy": 0.0151,
+        "9a.4 Controlled Ablations": 1.4327
+    }
+}

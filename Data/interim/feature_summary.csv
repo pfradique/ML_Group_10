@@ -1,0 +1,27 @@
+Feature,Data Type,Unique Values,Missing Values,Missing (%)
+relative_recency,float64,5034,1082,16.73
+purchase_value_cv,float64,5420,1048,16.2
+prior_purchase_with_discount,Int64,2,659,10.19
+transport_method_pref,string,50,625,9.66
+salesperson_pref,string,9,621,9.6
+payment_type_pref,string,8,620,9.58
+warehouse_pref,string,2,618,9.55
+purchase_frequency,float64,4271,603,9.32
+relative_purchase_value,float64,5865,603,9.32
+spend_181_365d,float64,4045,10,0.15
+is_first_purchase,Int64,2,0,0.0
+purchase_day_of_week,int32,7,0,0.0
+purchase_month,int32,12,0,0.0
+shipping_ratio,float64,1047,0,0.0
+profit_flag,Int64,2,0,0.0
+average_invoice_value,float64,6126,0,0.0
+profit_margin,float64,5906,0,0.0
+gross_profit,float64,6328,0,0.0
+discount_rate,float64,3728,0,0.0
+purchase_count_31_90d,float64,18,0,0.0
+purchase_count_181_365d,float64,38,0,0.0
+purchase_count_91_180d,float64,23,0,0.0
+spend_31_90d,float64,2430,0,0.0
+spend_91_180d,float64,3595,0,0.0
+purchase_frequency_trend,float64,64,0,0.0
+spending_trend,float64,3547,0,0.0

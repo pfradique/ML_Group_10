@@ -1,0 +1,13 @@
+Relative_Path,Size_KB
+cache\calibration_folds.joblib,4633.96
+cache\nb8_sbs_folds.joblib,7.97
+clientes.csv,347.49
+interim\clientes_clean.csv,351.26
+interim\feature_summary.csv,1.01
+interim\train_clean.csv,1888.79
+interim\train_engineered.csv,5379.09
+output\ML_Group_10_Version06.csv,11.58
+output\ML_Group_10_Version07.csv,11.58
+sample_submission.csv,11.58
+test.csv,372.71
+train.csv,2449.75

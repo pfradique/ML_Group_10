@@ -1,0 +1,240 @@
+{
+  "dataset": "train",
+  "steps": [
+    {
+      "column": "purchase_date",
+      "action": "Convert to datetime",
+      "reason": "Ensure correct chronological and temporal operations",
+      "rows_affected": 6469,
+      "carries": {
+        "operation": "to_datetime",
+        "errors": "raise"
+      }
+    },
+    {
+      "column": "Explanatory features",
+      "action": "Remove empty observations",
+      "reason": "All original explanatory features are missing",
+      "rows_affected": 65,
+      "carries": {
+        "operation": "dropna",
+        "subset": [
+          "Total a Pagar",
+          "Total Bruto",
+          "Total Liquido",
+          "Total Imp_",
+          "Total Portes",
+          "Total Desc_ Global",
+          "Total Desc_ Linha",
+          "Custo",
+          "N_ Detalhes",
+          "invoice_count_current_purchase",
+          "days_since_previous_purchase",
+          "customer_tenure_days",
+          "prior_purchase_count",
+          "prior_total_spend",
+          "prior_mean_purchase_value",
+          "prior_std_purchase_value",
+          "prior_min_purchase_value",
+          "prior_max_purchase_value",
+          "prior_mean_gap_days",
+          "prior_std_gap_days",
+          "purchase_count_30d",
+          "spend_30d",
+          "purchase_count_90d",
+          "spend_90d",
+          "purchase_count_180d",
+          "spend_180d",
+          "purchase_count_365d",
+          "spend_365d",
+          "payment_type",
+          "salesperson",
+          "commercial_zone",
+          "transport_method",
+          "warehouse",
+          "document_series",
+          "purchase_date",
+          "random_noise"
+        ],
+        "how": "all",
+        "training_only": true
+      }
+    },
+    {
+      "column": "prior_mean_gap_days",
+      "action": "Replace negative values with NaN",
+      "reason": "Variable must be non-negative",
+      "rows_affected": 16,
+      "carries": {
+        "operation": "replace_negative",
+        "replacement": null
+      }
+    },
+    {
+      "column": "prior_mean_purchase_value",
+      "action": "Recalculate inconsistent values",
+      "reason": "Mathematical consistency between total spend and purchase count",
+      "rows_affected": 78,
+      "carries": {
+        "formula": "prior_total_spend / prior_purchase_count",
+        "tolerance": 0.01
+      }
+    },
+    {
+      "column": "spend_365d",
+      "action": "Replace invalid values with NaN",
+      "reason": "Inconsistent historical spending values",
+      "rows_affected": 30,
+      "carries": {
+        "condition": "negative or equal to 1e9",
+        "replacement": null
+      }
+    },
+    {
+      "column": "days_since_previous_purchase",
+      "action": "Replace negative values with NaN",
+      "reason": "Days since previous purchase must be non-negative",
+      "rows_affected": 16,
+      "carries": {
+        "operation": "replace_negative",
+        "replacement": null
+      }
+    },
+    {
+      "column": "spend_365d",
+      "action": "Recover structural zeros",
+      "reason": "No previous purchases imply no historical spending",
+      "rows_affected": 19,
+      "carries": {
+        "condition": "prior_purchase_count == 0 and spend_365d is missing",
+        "replacement": 0
+      }
+    },
+    {
+      "column": "prior_mean_purchase_value",
+      "action": "Recover missing values",
+      "reason": "Mathematical relationship between total spend and purchase count",
+      "rows_affected": 194,
+      "carries": {
+        "formula": "prior_total_spend / prior_purchase_count",
+        "tolerance": 0.01
+      }
+    },
+    {
+      "column": "days_since_previous_purchase",
+      "action": "Recover missing values",
+      "reason": "Reconstruction from consecutive customer purchases",
+      "rows_affected": 207,
+      "carries": {
+        "method": "previous_purchase_date",
+        "require_consecutive_counts": true
+      }
+    },
+    {
+      "column": "spend_365d",
+      "action": "Recover missing values",
+      "reason": "Reconstruction from observed historical purchases",
+      "rows_affected": 196,
+      "carries": {
+        "method": "rolling_sum",
+        "window": "365D",
+        "closed": "left",
+        "require_matching_purchase_count": true
+      }
+    },
+    {
+      "column": "prior_mean_gap_days",
+      "action": "Recover missing values",
+      "reason": "Reconstruction from complete historical purchase dates",
+      "rows_affected": 178,
+      "carries": {
+        "method": "historical_mean_gap",
+        "require_complete_history": true,
+        "minimum_prior_purchases": 2
+      }
+    },
+    {
+      "column": "spend_365d",
+      "action": "Correct inconsistent values",
+      "reason": "Historical spending reconstructed from a complete 365-day window",
+      "rows_affected": 36,
+      "carries": {
+        "method": "rolling_sum",
+        "window": "365D",
+        "closed": "left",
+        "tolerance": 0.01
+      }
+    },
+    {
+      "column": "prior_max_purchase_value",
+      "action": "Correct inconsistent values",
+      "reason": "Reconstruction from complete historical purchase records",
+      "rows_affected": 35,
+      "carries": {
+        "method": "historical_maximum",
+        "require_complete_history": true,
+        "tolerance": 0.01
+      }
+    },
+    {
+      "column": "payment_type",
+      "action": "Simplify categorical labels",
+      "reason": "Remove redundant descriptive text",
+      "rows_affected": 6274,
+      "carries": {
+        "prefix": "Type",
+        "pattern": "(\\d+)$"
+      }
+    },
+    {
+      "column": "salesperson",
+      "action": "Simplify categorical labels",
+      "reason": "Remove redundant descriptive text",
+      "rows_affected": 6275,
+      "carries": {
+        "prefix": "Master",
+        "pattern": "(\\d+)$"
+      }
+    },
+    {
+      "column": "commercial_zone",
+      "action": "Simplify categorical labels",
+      "reason": "Remove redundant descriptive text",
+      "rows_affected": 6469,
+      "carries": {
+        "prefix": "Zone",
+        "pattern": "(\\d+)$"
+      }
+    },
+    {
+      "column": "transport_method",
+      "action": "Simplify categorical labels",
+      "reason": "Remove redundant descriptive text",
+      "rows_affected": 6273,
+      "carries": {
+        "prefix": "Method",
+        "pattern": "(\\d+)$"
+      }
+    },
+    {
+      "column": "warehouse",
+      "action": "Simplify categorical labels",
+      "reason": "Remove redundant descriptive text",
+      "rows_affected": 6274,
+      "carries": {
+        "prefix": "Warehouse",
+        "pattern": "(\\d+)$"
+      }
+    },
+    {
+      "column": "document_series",
+      "action": "Simplify categorical labels",
+      "reason": "Remove redundant descriptive text",
+      "rows_affected": 6469,
+      "carries": {
+        "prefix": "Serie",
+        "pattern": "(\\d+)$"
+      }
+    }
+  ]
+}

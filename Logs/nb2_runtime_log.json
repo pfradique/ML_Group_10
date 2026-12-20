@@ -1,0 +1,24 @@
+{
+    "notebook": "2_structure.ipynb",
+    "run_mode": "FULL",
+    "total_seconds": 0.4385,
+    "total_minutes": 0.0073,
+    "sections_seconds": {
+        "2.1 Data Inventory & Loading": 0.0752,
+        "2.2 Dimensions & Schema": 0.0675,
+        "2.3 Sample & Schema Inspection": 0.1052,
+        "2.4 Descriptive Statistics": 0.0837
+    },
+    "sections_minutes": {
+        "2.1 Data Inventory & Loading": 0.0013,
+        "2.2 Dimensions & Schema": 0.0011,
+        "2.3 Sample & Schema Inspection": 0.0018,
+        "2.4 Descriptive Statistics": 0.0014
+    },
+    "generated_outputs": [
+        "..\\Results\\nb2_data_folder_inventory.csv",
+        "..\\Results\\nb2_dataset_overview.csv",
+        "..\\Results\\nb2_train_describe.csv",
+        "..\\Logs\\nb2_runtime_log.json"
+    ]
+}

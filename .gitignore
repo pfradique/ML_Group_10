@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Results/Snapshots/
+Backup_*/
+Results_bkup/
+md_exports/
+foto_*.csv
+*.tmp

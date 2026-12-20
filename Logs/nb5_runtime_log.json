@@ -1,0 +1,31 @@
+{
+    "notebook": "5_data_cleaning.ipynb",
+    "run_mode": "FULL",
+    "total_seconds": 0.9378,
+    "total_minutes": 0.0156,
+    "sections_seconds": {
+        "5.2 Structural Data Cleaning": 0.0187,
+        "5.3 Invalid Value Treatment": 0.0184,
+        "5.4 Rule-Based Missing Value Recovery": 0.16,
+        "5.5 Customer Dataset Cleaning": 0.1324,
+        "5.6 Categorical Label Standardization": 0.0851,
+        "5.7 Final Validation & Export": 0.237
+    },
+    "sections_minutes": {
+        "5.2 Structural Data Cleaning": 0.0003,
+        "5.3 Invalid Value Treatment": 0.0003,
+        "5.4 Rule-Based Missing Value Recovery": 0.0027,
+        "5.5 Customer Dataset Cleaning": 0.0022,
+        "5.6 Categorical Label Standardization": 0.0014,
+        "5.7 Final Validation & Export": 0.0039
+    },
+    "generated_outputs": [
+        "..\\Data\\interim\\train_clean.csv",
+        "..\\Data\\interim\\clientes_clean.csv",
+        "..\\Logs\\train_cleaning_log.json",
+        "..\\Logs\\customer_cleaning_log.json",
+        "..\\Results\\nb5_cleaning_summary.csv",
+        "..\\Results\\nb5_consistency_after.csv",
+        "..\\Logs\\nb5_runtime_log.json"
+    ]
+}
